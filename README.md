@@ -47,15 +47,3 @@ const developer = {
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/u5398446195-cell/u5398446195-cell/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
-
-## CONTACT
-
-<p align="center">
-  <a href="https://github.com/u5398446195-cell">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B026FF,100:00F5FF&height=120&section=footer" />
-</p>
