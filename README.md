@@ -6,6 +6,12 @@
   <img src="https://img.shields.io/badge/FOCUS-WEB%20%26%20RUST-B026FF?style=for-the-badge" />
 </p>
 
+<p align="center">
+  <img src="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fin.pinterest.com%2Fpin%2F28640147623985374%2F&ved=0CBcQjRxqFwoTCKDVmZDGzpgDFQAAAAAdAAAAABA4&opi=89978449" />
+</p>
+
+
+
 ## ABOUT ME
 
 ```js
