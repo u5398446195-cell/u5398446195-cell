@@ -2,11 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=700&lines=TEWFIK;FULL+STACK+DEVELOPER;NEXT.JS+%7C+REACT+%7C+RUST" alt="Tewfik - Full Stack Developer" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-WEB%20%26%20RUST-B026FF?style=for-the-badge" />
-</p>
-
-
 
 
 ## ABOUT ME
