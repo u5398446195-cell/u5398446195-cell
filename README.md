@@ -6,9 +6,6 @@
   <img src="https://img.shields.io/badge/FOCUS-WEB%20%26%20RUST-B026FF?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <img src="4bf4770fecb7af2331857a39deed3019.gif" />
-</p>
 
 
 
@@ -53,3 +50,9 @@ const developer = {
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/u5398446195-cell/u5398446195-cell/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
+
+
+<p align="center">
+  <img src="4bf4770fecb7af2331857a39deed3019.gif" />
+</p>
+
