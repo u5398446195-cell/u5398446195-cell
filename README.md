@@ -1,31 +1,12 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=2675ff&center=true&vCenter=true&width=700&lines=Hello;Bonjour;Ni%20hao" alt="Tewfik" />
 </p>
-<p align="center">
-  <img src="Image_glitched_2.png" />
-</p>
-## ABOUT ME
 
-```js
-const developer = {
-  name: "Tewfik",
-  role: "Full Stack Developer",
-  web: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js"],
-  systems: ["Rust", "Bevy", "Emulation"],
-  currently: "Building an AI that learns to drive",
-};
-```
-
-- Web apps and interfaces with Next.js, React and Tailwind
-- Systems and game programming in Rust: a CHIP-8 emulator, 3D with Bevy
-
-## TECH STACK
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,docker,rust,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,docker,rust,git,github,python,godot" />
 </p>
 
-## GITHUB STATS
 
 
 
