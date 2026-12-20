@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=700&lines=TEWFIK;CHOUPETA;Ni%20hao" alt="Tewfik" />
 </p>
 <p align="center">
-  <img src"Image_glitched_2.png" />
+  <img src="Image_glitched_2.png" />
 </p>
 ## ABOUT ME
 
