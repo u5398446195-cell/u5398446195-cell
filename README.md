@@ -27,13 +27,16 @@ const developer = {
 
 ## GITHUB STATS
 
+
+
+
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=u5398446195-cell&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B026FF&icon_color=00F5FF&text_color=FFFFFF" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=u5398446195-cell&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B026FF&text_color=FFFFFF" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=u5398446195-cell&show_icons=true&theme=default&hide_border=true&bg_color=F2F2F2&title_color=333333&icon_color=777777&text_color=444444" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=u5398446195-cell&layout=compact&theme=default&hide_border=true&bg_color=F2F2F2&title_color=333333&text_color=444444" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=u5398446195-cell&theme=tokyonight&hide_border=true&background=0D1117&ring=B026FF&fire=00F5FF&currStreakLabel=B026FF" />
+  <img src="https://streak-stats.demolab.com?user=u5398446195-cell&theme=default&hide_border=true&background=F2F2F2&ring=777777&fire=555555&currStreakLabel=333333&sideLabels=444444&currStreakNum=333333&sideNums=444444&dates=888888" />
 </p>
 
 ## CONTRIBUTION SNAKE
